@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Data
+ollama-assistant/
+chats/
+app.lock
+settings.json
+
+# OS
+.DS_Store
